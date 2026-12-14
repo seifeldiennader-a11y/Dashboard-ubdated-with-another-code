@@ -1,0 +1,15 @@
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Domain\bin\Debug\net10.0\FeSekty.Domain.deps.json
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Domain\bin\Debug\net10.0\FeSekty.Domain.dll
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Domain\bin\Debug\net10.0\FeSekty.Domain.pdb
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Domain\bin\Debug\net10.0\FeSekty.Domain.Shared.dll
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Domain\bin\Debug\net10.0\FeSekty.Domain.Shared.pdb
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Domain\obj\Debug\net10.0\FeSekty.Domain.csproj.AssemblyReference.cache
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Domain\obj\Debug\net10.0\FeSekty.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Domain\obj\Debug\net10.0\FeSekty.Domain.AssemblyInfoInputs.cache
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Domain\obj\Debug\net10.0\FeSekty.Domain.AssemblyInfo.cs
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Domain\obj\Debug\net10.0\FeSekty.Domain.csproj.CoreCompileInputs.cache
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Domain\obj\Debug\net10.0\FeSekty..64F3AAF8.Up2Date
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Domain\obj\Debug\net10.0\FeSekty.Domain.dll
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Domain\obj\Debug\net10.0\refint\FeSekty.Domain.dll
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Domain\obj\Debug\net10.0\FeSekty.Domain.pdb
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Domain\obj\Debug\net10.0\ref\FeSekty.Domain.dll

@@ -1,0 +1,17 @@
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.HttpApi\bin\Debug\net10.0\FeSekty.Mobile.HttpApi.deps.json
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.HttpApi\bin\Debug\net10.0\FeSekty.Mobile.HttpApi.dll
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.HttpApi\bin\Debug\net10.0\FeSekty.Mobile.HttpApi.pdb
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.HttpApi\bin\Debug\net10.0\FeSekty.Domain.Shared.dll
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.HttpApi\bin\Debug\net10.0\FeSekty.Mobile.Application.Contracts.dll
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.HttpApi\bin\Debug\net10.0\FeSekty.Mobile.Application.Contracts.pdb
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.HttpApi\bin\Debug\net10.0\FeSekty.Domain.Shared.pdb
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.HttpApi\obj\Debug\net10.0\FeSekty.Mobile.HttpApi.csproj.AssemblyReference.cache
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.HttpApi\obj\Debug\net10.0\FeSekty.Mobile.HttpApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.HttpApi\obj\Debug\net10.0\FeSekty.Mobile.HttpApi.AssemblyInfoInputs.cache
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.HttpApi\obj\Debug\net10.0\FeSekty.Mobile.HttpApi.AssemblyInfo.cs
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.HttpApi\obj\Debug\net10.0\FeSekty.Mobile.HttpApi.csproj.CoreCompileInputs.cache
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.HttpApi\obj\Debug\net10.0\FeSekty..0591662F.Up2Date
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.HttpApi\obj\Debug\net10.0\FeSekty.Mobile.HttpApi.dll
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.HttpApi\obj\Debug\net10.0\refint\FeSekty.Mobile.HttpApi.dll
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.HttpApi\obj\Debug\net10.0\FeSekty.Mobile.HttpApi.pdb
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.HttpApi\obj\Debug\net10.0\ref\FeSekty.Mobile.HttpApi.dll

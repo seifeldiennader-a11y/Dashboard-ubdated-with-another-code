@@ -1,0 +1,15 @@
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.Application.Contracts\bin\Debug\net10.0\FeSekty.Mobile.Application.Contracts.deps.json
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.Application.Contracts\bin\Debug\net10.0\FeSekty.Mobile.Application.Contracts.dll
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.Application.Contracts\bin\Debug\net10.0\FeSekty.Mobile.Application.Contracts.pdb
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.Application.Contracts\bin\Debug\net10.0\FeSekty.Domain.Shared.dll
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.Application.Contracts\bin\Debug\net10.0\FeSekty.Domain.Shared.pdb
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.Application.Contracts\obj\Debug\net10.0\FeSekty.Mobile.Application.Contracts.csproj.AssemblyReference.cache
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.Application.Contracts\obj\Debug\net10.0\FeSekty.Mobile.Application.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.Application.Contracts\obj\Debug\net10.0\FeSekty.Mobile.Application.Contracts.AssemblyInfoInputs.cache
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.Application.Contracts\obj\Debug\net10.0\FeSekty.Mobile.Application.Contracts.AssemblyInfo.cs
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.Application.Contracts\obj\Debug\net10.0\FeSekty.Mobile.Application.Contracts.csproj.CoreCompileInputs.cache
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.Application.Contracts\obj\Debug\net10.0\FeSekty..F387397C.Up2Date
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.Application.Contracts\obj\Debug\net10.0\FeSekty.Mobile.Application.Contracts.dll
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.Application.Contracts\obj\Debug\net10.0\refint\FeSekty.Mobile.Application.Contracts.dll
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.Application.Contracts\obj\Debug\net10.0\FeSekty.Mobile.Application.Contracts.pdb
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.Mobile.Application.Contracts\obj\Debug\net10.0\ref\FeSekty.Mobile.Application.Contracts.dll

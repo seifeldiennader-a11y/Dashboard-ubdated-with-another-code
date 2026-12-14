@@ -1,0 +1,17 @@
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.HttpApi\bin\Debug\net10.0\FeSekty.HttpApi.deps.json
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.HttpApi\bin\Debug\net10.0\FeSekty.HttpApi.dll
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.HttpApi\bin\Debug\net10.0\FeSekty.HttpApi.pdb
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.HttpApi\bin\Debug\net10.0\FeSekty.Application.Contracts.dll
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.HttpApi\bin\Debug\net10.0\FeSekty.Domain.Shared.dll
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.HttpApi\bin\Debug\net10.0\FeSekty.Application.Contracts.pdb
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.HttpApi\bin\Debug\net10.0\FeSekty.Domain.Shared.pdb
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.HttpApi\obj\Debug\net10.0\FeSekty.HttpApi.csproj.AssemblyReference.cache
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.HttpApi\obj\Debug\net10.0\FeSekty.HttpApi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.HttpApi\obj\Debug\net10.0\FeSekty.HttpApi.AssemblyInfoInputs.cache
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.HttpApi\obj\Debug\net10.0\FeSekty.HttpApi.AssemblyInfo.cs
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.HttpApi\obj\Debug\net10.0\FeSekty.HttpApi.csproj.CoreCompileInputs.cache
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.HttpApi\obj\Debug\net10.0\FeSekty..0C9CAF08.Up2Date
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.HttpApi\obj\Debug\net10.0\FeSekty.HttpApi.dll
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.HttpApi\obj\Debug\net10.0\refint\FeSekty.HttpApi.dll
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.HttpApi\obj\Debug\net10.0\FeSekty.HttpApi.pdb
+C:\Users\Family\Pictures\FeSekty-updated\FeSekty-main\src\FeSekty.HttpApi\obj\Debug\net10.0\ref\FeSekty.HttpApi.dll
