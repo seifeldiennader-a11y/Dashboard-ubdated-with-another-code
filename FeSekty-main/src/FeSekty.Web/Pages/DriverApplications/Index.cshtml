@@ -1,0 +1,41 @@
+@page
+@model FeSekty.Web.Pages.DriverApplications.IndexModel
+@using FeSekty.Web.Menus
+@using FeSekty.Localization
+@using Microsoft.AspNetCore.Mvc.Localization
+@using Volo.Abp.AspNetCore.Mvc.UI.Layout
+@inject IPageLayout PageLayout
+@inject IHtmlLocalizer<FeSektyResource> L
+@{
+    PageLayout.Content.Title = L["Menu:DriverApplications"].Value;
+    PageLayout.Content.MenuItemName = FeSektyMenus.DriverApplications;
+}
+
+@section scripts {
+    <abp-script src="/Pages/DriverApplications/index.js" />
+}
+
+<input type="search" class="fs-search" placeholder="@L["SearchApplications"].Value" aria-label="@L["SearchApplications"].Value" />
+
+<div class="fs-head">
+    <div>
+        <h1>@L["Menu:DriverApplications"]</h1>
+        <div class="fs-sub">@L["ApplicationsSub"]</div>
+    </div>
+</div>
+
+<div class="fs-stats" id="Stats"></div>
+
+<div class="fs-bar">
+    <div class="fs-filters">
+        <button type="button" class="fs-pill on" data-status="">@L["All"]</button>
+        <button type="button" class="fs-pill" data-status="0">@L["Enum:DriverApplicationStatus.0"]</button>
+        <button type="button" class="fs-pill" data-status="1">@L["Enum:DriverApplicationStatus.1"]</button>
+        <button type="button" class="fs-pill" data-status="2">@L["Enum:DriverApplicationStatus.2"]</button>
+    </div>
+    <div class="fs-bar-end"></div>
+</div>
+
+<div class="fs-card fs-table-card">
+    <table id="DriverApplicationsTable" class="w-100"></table>
+</div>

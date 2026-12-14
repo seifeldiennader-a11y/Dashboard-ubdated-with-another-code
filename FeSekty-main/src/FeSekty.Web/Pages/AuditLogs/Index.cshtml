@@ -1,0 +1,40 @@
+@page
+@model FeSekty.Web.Pages.AuditLogs.IndexModel
+@using FeSekty.Web.Menus
+@using FeSekty.Localization
+@using Microsoft.AspNetCore.Mvc.Localization
+@using Volo.Abp.AspNetCore.Mvc.UI.Layout
+@inject IPageLayout PageLayout
+@inject IHtmlLocalizer<FeSektyResource> L
+@{
+    PageLayout.Content.Title = L["Menu:AuditLog"].Value;
+    PageLayout.Content.MenuItemName = FeSektyMenus.AuditLogs;
+}
+
+@section scripts {
+    <abp-script src="/Pages/AuditLogs/index.js" />
+}
+
+<input type="search" class="fs-search" placeholder="@L["SearchAuditLog"].Value" aria-label="@L["SearchAuditLog"].Value" />
+
+<div class="fs-head">
+    <div>
+        <h1>@L["Menu:AuditLog"]</h1>
+        <div class="fs-sub">@L["AuditLogSub"]</div>
+    </div>
+</div>
+
+<div class="fs-bar">
+    <div class="fs-filters">
+        <button type="button" class="fs-pill on" data-status="">@L["All"]</button>
+        <button type="button" class="fs-pill" data-status="logins">@L["AuditLogins"]</button>
+        <button type="button" class="fs-pill" data-status="approvals">@L["AuditApprovals"]</button>
+        <button type="button" class="fs-pill" data-status="changes">@L["AuditChanges"]</button>
+        <button type="button" class="fs-pill" data-status="deletions">@L["AuditDeletions"]</button>
+    </div>
+    <div class="fs-bar-end"></div>
+</div>
+
+<div class="fs-card fs-table-card">
+    <table id="AuditLogsTable" class="w-100"></table>
+</div>
